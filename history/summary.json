@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 867,
-    "timeDay": 445,
-    "timeWeek": 400,
-    "timeMonth": 452,
-    "timeYear": 867,
+    "time": 864,
+    "timeDay": 468,
+    "timeWeek": 420,
+    "timeMonth": 457,
+    "timeYear": 864,
     "dailyMinutesDown": {
       "2026-08-16": 117
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 529,
-    "timeDay": 502,
-    "timeWeek": 431,
-    "timeMonth": 487,
+    "timeDay": 532,
+    "timeWeek": 454,
+    "timeMonth": 490,
     "timeYear": 529,
     "dailyMinutesDown": {
       "2026-08-16": 107
@@ -51,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 108,
-    "timeDay": 109,
-    "timeWeek": 95,
-    "timeMonth": 108,
+    "timeDay": 117,
+    "timeWeek": 100,
+    "timeMonth": 109,
     "timeYear": 108,
     "dailyMinutesDown": {}
   },
@@ -68,11 +68,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 335,
-    "timeDay": 196,
-    "timeWeek": 238,
-    "timeMonth": 297,
-    "timeYear": 335,
+    "time": 338,
+    "timeDay": 467,
+    "timeWeek": 294,
+    "timeMonth": 307,
+    "timeYear": 338,
     "dailyMinutesDown": {}
   },
   {
@@ -86,11 +86,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 310,
-    "timeDay": 184,
-    "timeWeek": 269,
-    "timeMonth": 290,
-    "timeYear": 310,
+    "time": 313,
+    "timeDay": 464,
+    "timeWeek": 285,
+    "timeMonth": 298,
+    "timeYear": 313,
     "dailyMinutesDown": {}
   },
   {
@@ -104,11 +104,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 417,
-    "timeDay": 285,
-    "timeWeek": 352,
-    "timeMonth": 404,
-    "timeYear": 417,
+    "time": 420,
+    "timeDay": 543,
+    "timeWeek": 377,
+    "timeMonth": 414,
+    "timeYear": 420,
     "dailyMinutesDown": {}
   }
 ]
